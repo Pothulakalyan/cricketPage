@@ -1,0 +1,113 @@
+.bg-container
+{
+	background-color: white;
+	height: 100vh;
+	border: 15px solid #e6f6ff;
+	border-radius:20px;
+}
+.description
+{
+	font-size: 20px;
+	font-family: sans-serif;
+	margin: 20px;
+	width: 300px;
+}
+.button
+{
+	margin-left: 20px;
+}
+
+.medical-care-img
+{
+	margin: 20px;
+	padding: 10px;
+}
+.Covid19-tests
+{
+	background-color: #eff6ff;
+	margin: 20px;
+	border-radius: 10px;
+}
+.covid-img
+{
+	height: 90px;
+	width: 90px;
+	padding: 20px;
+	margin: 20px;
+}
+.c19test-heaing
+{
+	font-size: 22px;
+	font-family: sans-serif;
+	font-weight: bold;
+	margin: 10px;
+}
+.c19description
+{
+	font-size: 15px;
+	font-family: cursive;
+
+}
+.heading11
+{
+	font-size: 20px;
+	font-family: roboto;
+	font-weight: bold;
+	margin-left:18px ;
+}
+.images-of-symptoms
+{
+	background-color: white;
+
+}
+.st-div-container1
+{
+	background-color: #3ebd93;
+	height: 140px;
+	width: 120px;
+	border-radius: 15px;
+	margin: 12px;
+}
+.st-div-container2
+{
+	background-color: #e668a7;
+	height: 140px;
+	width: 120px;
+	border-radius: 15px;
+	margin: 12px;
+}
+.st-div-container3
+{
+	background-color: #a368fc;
+	height: 140px;
+	width: 120px;
+	border-radius: 15px;
+	margin: 12px;
+}
+.im1
+{
+	margin: 30px;
+
+}
+.hding1 
+{
+	color: white;
+	padding-left: 15px;
+	font-weight: bold;
+}
+.bottom-continer
+{
+	background-color: #e12d3919;
+	border-radius: 15px;
+	margin: 20px;
+	padding: 20px;
+}
+.img-doctor
+{
+	padding: 30px;
+}
+.h-doctor
+{
+	margin: 10px;
+	font-size: 20px;
+}

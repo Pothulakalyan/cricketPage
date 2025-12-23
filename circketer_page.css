@@ -1,0 +1,90 @@
+.Cricketer-top-section
+{
+	background-color:#fb4e71;
+	height: 25vh;
+
+}
+.top-heading
+{
+	color: white;
+	font-family: roboto;
+	font-size: 28px;
+	
+	font-weight: bold;
+	margin: 10px;
+}
+.top-description
+{
+	color: white;
+	font-family: roboto;
+	font-size: 16px;
+	padding: 5px;
+
+
+}
+.top-image
+{
+	padding: 30px;
+	height: 200px;
+
+}
+.bottom-section
+{
+	background-color: #e6f6ff;
+	
+
+}
+.side-heading
+{
+	font-family: roboto;
+	font-weight: bold;
+	font-size: 15px;
+	padding: 10px;
+}
+.bottom-section-container
+{
+	background-color: white;
+	margin: 20px;
+	border-radius: 17px;
+
+}
+.heading1
+{
+	padding: 5px;
+	font-size: 17px;
+}
+.btm-description
+{
+	padding: 7px;
+}
+.heading-description
+{
+	font-size: 16px;
+	font-family: sans-serif;
+	font-weight: bold;
+	padding: 10px;
+}
+.decription_one
+{
+	font-family: roboto;
+	font-size: 13px;
+	padding: 5px;
+	width: 120px;
+
+}
+.button
+{
+	text-align: center;
+	margin: 20px;
+}
+.videos-description
+{
+	margin: 15px;
+}
+.image_two
+{
+	height: 85px;
+	width: 100px;
+	border-radius: 15px;
+
+}
